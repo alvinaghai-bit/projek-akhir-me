@@ -1,0 +1,1166 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.p{
+    width: 100%;
+    height: 100vh;
+    background-color: #a9a9bb;
+}
+.uuy{
+    width: 100%;
+    height: 100vh;
+    background-color:#a9a9bb ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+}
+.lkjo{
+    width: 100%;
+    height: 100vh;
+    background-color: #dddde2;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.juy{
+    width: 100%;
+    height: 180vh;
+    background-color: #e4dbd3;
+}
+.jyt{
+    width: 100%;
+    height: 50vh;
+    background-color: #a9a9bb;
+}
+.yub{
+    width: 100%;
+    height: 85vh;
+     background-color: #72727e;
+}
+.k{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 8%;
+}
+.w1{
+    width: 35%;
+    height: 10vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap:13%;
+
+
+}
+.huy{
+    width: 100%;
+    
+    height: 6vh;
+    display: flex;
+    gap: 10%;
+    justify-content: center;
+    align-items: center;
+}
+.huy a{
+    font-size: 16px;
+}
+.w1 a{
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+}
+.w1 h1{
+    font-size: 30px;
+    color:white;
+}
+.w3{
+    width: 30%;
+    height: 10vh;
+    display: flex;
+   
+    align-items: center;
+}
+.w3 button{
+    width: 40%;
+    height: 6vh;
+    background-color: #95a7b6;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    margin-left: 350px;
+}
+.y{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.yt{
+    width: 40%;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.yit{
+    width: 35%;
+    height: 70vh;
+}
+.yy{
+    width: 58%;
+    height: 60vh;
+    background-color: rgb(252, 249, 244);
+    display: flex;
+    justify-content: center;
+
+}
+.jj{
+    width: 88%;
+    height: 48vh;
+    margin-top: 30px;
+    
+}
+.ugh img{
+    width: 4%;
+    height: 2.8vh;
+}
+.re{
+    width: 100%;
+    height:3vh;
+    margin-top: 80px;
+    display: flex;
+    font-size: 15px;
+    align-items: center;
+}
+.re h6{
+    margin-left: 6px;
+}
+.kk{
+    width: 100%;
+    height: 6vh;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+}
+.kj{
+     width: 100%;
+    height: 6vh;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+}
+.lk{
+     width: 100%;
+    height: 6vh;
+    display: flex;
+    align-items: center;
+    font-size: 25px;
+}
+.jh{
+     width: 100%;
+    height: 11vh;
+   font-size: 25px;
+}
+.yu{
+     width: 100%;
+    height: 6vh;
+   
+    display: flex;
+    align-items: center;
+}
+.ya{
+    width: 7.80%;
+    height: 5vh;
+    border: 1px solid rgb(155, 134, 18);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lki{
+     width: 100%;
+    height: 10vh;
+}
+.lkii{
+     width: 100%;
+    height: 8vh;
+}
+.tre{
+    width: 35%;
+     height: 85vh;
+   
+}
+.reo img{
+    width: 100%;
+    height: 35vh;
+    border-radius: 20px;
+}
+.ju{
+    width: 40%;
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.TREW{
+    width: 80%;
+    height: 70vh;
+    background-color: rgb(252, 249, 244);
+    display: flex;
+    justify-content: center;
+}
+.rew{
+     width: 90%;
+    height: 55vh;
+    background-color:rgb(235, 232, 228); 
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.uio{
+    width: 90%;
+    height: 50vh;
+    overflow: scroll;
+}
+.uio::-webkit-scrollbar{
+    display: none;
+}
+.reh{
+    width: 100%;
+    height:3vh;
+    margin-top: 80px;
+    display: flex;
+    font-size: 50px;
+    align-items: center;
+}
+.reh h6{
+    margin-left: 6px;
+}
+.kkh{
+    width: 100%;
+    height: 6vh;
+    font-size:25px;
+    display: flex;
+    align-items: center;
+}
+.kjh{
+     width: 100%;
+    height: 6vh;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+}
+.lkh{
+     width: 100%;
+    height: 6vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-left: -30px; 
+
+}
+.lkh h1{
+    font-size: 50px;
+}
+.lkh h3{
+    font-size:48px;
+}
+.kliu{
+    width: 100%;
+    height: 6vh;
+    font-size: 50px;
+}
+.ytrw{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.uyto{
+    width: 60%;
+    height: 8vh;
+    border: 2px solid rgb(153, 133, 19);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.uyto a{
+    text-decoration: none;
+    font-size: 25px ;
+    color: #7c7777;
+}
+.ugh{
+    width: 100%;
+    height: 3vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5%;
+}
+.treo{
+    width: 35%;
+     height: 85vh;
+}
+.reho{
+    width: 100%;
+    height:3vh;
+    margin-top: 80px;
+    display: flex;
+    font-size: 50px;
+    align-items: center;
+}
+.reho h6{
+    margin-left: 6px;
+}
+.kkho{
+    width: 100%;
+    height: 7vh;
+    
+    display: flex;
+    align-items: center;
+    font-size: 50px;
+}
+.kjho{
+     width: 100%;
+    height: 7vh;
+    font-size: 50px;
+    display: flex;
+    align-items: center;
+}
+.lkho{
+     width: 100%;
+    height: 7vh;
+    display: flex;
+    align-items: center;
+}
+.kjg{
+    width: 40%;
+    height: 85vh;
+}
+.bt{
+    width: 100%;
+    height: 38vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.btg{
+    width: 100%;
+    height: 47vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.reo{
+    width: 80%;
+    height: 35vh;
+    border-radius: 20px;
+}
+.lku{
+    width: 36%;
+    height: 40vh;
+    margin-left: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lko{
+     width: 36%;
+    height: 40vh;
+    margin-right:60px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.kyun{
+    width: 98%;
+    height: 39vh;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #bebec4;
+}
+.trwq{
+    width: 91%;
+    height: 36vh;
+    overflow: scroll;
+}
+.trwq::-webkit-scrollbar{
+    display: none;
+}
+.mnu{
+    width: 100%;
+    height: 70vh;
+}
+.mku{
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.iop{
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.kkhoi{
+    width: 100%;
+    height: 7vh;
+    
+    display: flex;
+    align-items: center;
+}
+.kjhoi{
+     width: 100%;
+    height: 7vh;
+
+    display: flex;
+    align-items: center;
+}
+.lkhoi{
+     width: 100%;
+    height: 7vh;
+    display: flex;
+    align-items: center;
+}
+.mkl{
+    width: 40%;
+    height: 60vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+}
+.kuy{
+    width: 50%;
+    height: 60vh;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.kkhou{
+    width: 100%;
+    height: 7vh;
+    
+    display: flex;
+    align-items: center;
+    font-size: 40px;
+
+}
+.kjhou{
+     width: 100%;
+    height: 6vh;
+     
+    display: flex;
+    align-items: center;
+    font-size: 40px;
+}
+.lkhou{
+     width: 100%;
+    height: 16vh;
+    display: flex;
+    align-items: center;
+    
+     font-size: 40px;
+
+}
+
+.iouy{
+    width: 50%;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.opm{
+    width: 50%;
+    height: 60vh;
+    display: flex;
+    justify-content: space-between;
+}
+.utik{
+    width: 50%;
+    height: 60vh;
+}
+.atik{
+    width: 50%;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.yupi{
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}   
+.gupi{
+    width: 90%;
+    height: 25vh;
+    border-radius: 20px;
+}
+.gupi img{
+    width: 100%;
+    height: 25vh;
+    border-radius: 20px;
+}
+.gaji{
+    width: 90%;
+    height: 56vh;
+    border-radius: 20px;
+}
+.gaji img{
+    width: 100%;
+    height: 60vh;
+    border-radius: 20px;
+     border: 2px solid rgb(129, 111, 5);
+}
+.ijo{
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+.popo{
+    width: 23%;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 20px;
+}
+.papa{
+    width: 100%;
+    height: 18vh;
+    border-radius:  0px 0px 20px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(243, 239, 239);
+}
+.baba{
+    width: 80%;
+    height: 15vh;
+    display: flex;
+    flex-direction: column;
+    overflow: scroll;
+}
+.baba::-webkit-scrollbar{
+    display: none;
+}
+.baba h1{
+    font-size: 33px; 
+    color: rgb(88, 86, 97);
+}
+.baba h3{
+    font-size: 20px;
+    color: rgb(134, 129, 148);
+}
+.baba h6{
+    font-size: 13px;
+    color: #918b87;
+}
+.pipi{
+    width: 100%;
+    height: 22vh;
+    border-radius:0px 0px 20px 20px;
+}
+.pipi img{
+    width: 100%;
+    height: 22vh;
+     border-radius: 20px 20px 0px 0px;
+}
+.qweer{
+    width: 23.5%;
+    height: 55vh;
+    border-radius:10px ;
+}
+.nbv{
+    width: 100%;
+    height: 43vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mgt{
+     width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    
+}
+.mgt h6{
+    margin-right: 0px;
+}
+.yuip{
+    width: 90%;
+    height: 36vh;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    overflow: scroll;
+    
+}
+.nbv:hover{
+    font-size: 25px;
+    color: black;
+}
+.papa:hover{
+    font-size: 40px;
+    color: black;
+}
+
+.yuip::-webkit-scrollbar{
+    display: none;
+}
+.jtr{
+    width: 30%;
+    height: 6vh;
+    border-radius: 50%;
+}
+.yuipn{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    color: #5d5d66;
+}
+.yuipin{
+    width: 100%;
+    height: 3vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    letter-spacing:-4% ;
+    color: white;
+}
+.mjo{
+    width:18% ;
+    height: 6vh;
+    border: 2px solid rgb(150, 130, 18);
+    border-radius:20px ;
+    background-color: #52525c;
+    font-size: 30px;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.klop{
+    width: 100%;
+    height: 3vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+.klip{
+    width: 100%;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+}
+.mkpo{
+    width: 100%;
+    height: 40vh;
+    display: flex;
+    justify-content: space-around;
+}
+.uiol{
+    width: 21%;
+    height: 40vh;
+
+}
+.oyy{
+    width: 100%;
+    height: 2vh;
+    font-size: 20px;
+    color: #232327;
+    font-weight: bold;
+}
+.gtre{
+    width: 100%;
+    height:8vh ;
+    font-size: 30px;
+    color: #4a4a52;
+    letter-spacing: -4%;
+}
+.kjl{
+    width: 100%;
+    height: 26vh;
+    overflow: scroll;
+    font-size: 28px;
+    color: rgb(163, 154, 154);
+}
+.kjl::-webkit-scrollbar{
+    display: none;
+}
+.jki{
+    width: 100%;
+    height: 80vh;
+     background-color: #72727e;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     flex-direction: column;
+}
+.gtup{
+    width: 100%;
+    height: 50vh;
+
+    display: flex;
+    justify-content: space-around;
+}
+.gtupv{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.lkjp{
+    width: 30% ;
+    height: 50vh;
+    
+    display: flex;
+    justify-content: center;
+    color: white;
+    flex-direction: column;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lkjpk{
+    width: 30% ;
+    height: 50vh;
+   
+    color: white;
+    font-size: 30px;
+    
+}
+.pohg{
+    width: 100%;
+    height: 5vh;
+    
+}
+.pohgi{
+    width: 100%;
+    height: 5vh;
+    
+}
+.pohgi h3{
+    margin-left: 60px;
+}
+
+.fug{
+    width: 80%;
+    height: 40vh;
+   
+    
+}
+img .pls{
+    width: 4%;
+    height: 2.8vh;
+}
+.fugi{
+    width: 100%;
+    height: 3vh;
+    
+}
+.fog{
+    width: 100%;
+    height: 30vh;
+    
+}
+.jnb{
+    width: 100%;
+    height: 10vh;
+    
+}
+.mnb{
+    display: flex;
+    
+    align-items: center;
+    
+}
+.mnb button, input{
+    width: 50%;
+    height: 7vh;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+.kjgi{
+    width: 30%;
+    height: 20vh;
+  
+    display: flex;
+    flex-direction: column;
+}
+.kjgi h6{
+    font-size: 20px;
+}
+.ghy{
+    width: 100%;
+    height: 4vh;
+
+}
+.ghy img{
+    margin-left: 30px;
+}
+@media (max-width: 375px){
+
+*{
+    box-sizing: border-box;
+}
+.p, .uuy, .lkjo, .juy, .yub, .mnu, .mku, .mkj, .iop, .gtup {
+    height: auto;
+    padding: 30px 15px;
+    width: 100%;
+}
+.juy{
+    height: auto;
+}
+.k{
+    flex-direction: column;
+    height: auto;
+    gap: 10px;
+}
+
+.w1{
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.w1 h1{
+    font-size: 20px;
+}
+
+.w1 a{
+    font-size: 14px;
+}
+
+.w3{
+    width: 100%;
+    justify-content: center;
+}
+
+.w3 button{
+    width: 90%;
+    height: 40px;
+    margin-left: 0;
+}
+.ya{
+    margin-left: 30px;
+    width: 10%;
+}
+.y{
+    flex-direction: column;
+}
+
+.yit, .yt{
+    width: 100%;
+}
+
+.yy{
+    width: 100%;
+    margin-top: 20px;
+}
+.jj{
+    margin-bottom: 10px;
+}
+.jj img{
+    width: 100%;
+    height: auto;
+}
+h1{
+    font-size: 22px !important;
+    line-height: 1.3;
+}
+
+h6{
+    font-size: 14px !important;
+}
+.uuy{
+    flex-direction: column;
+}
+
+.tre, .ju{
+    width: 100%;
+}
+
+.TREW{
+    width: 100%;
+    margin-top: 20px;
+}
+
+.rew{
+    height: 60vh;
+}
+
+.uio{
+    height: 250px;
+}
+.lkjo{
+    flex-direction: column;
+}
+
+.treo, .kjg{
+    width: 100%;
+}
+.treo{
+    height: 76vh;
+}
+.lkjo{
+    height: 220vh;
+}
+.uuy{
+    height: auto;
+}
+.tre{
+    margin-top: 230px;
+}
+.reo{
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.btg{
+    flex-direction: column;
+}
+
+.lku, .lko{
+    width: 100%;
+    margin: 10px 0;
+}
+.kjg{
+    margin-bottom: 190px;
+    height: auto;
+}
+.reo img{
+    height: 30VH;
+}
+/* IMAGE GRID */
+.kuy{
+    flex-direction: column;
+}
+.opm{
+    width: 100%;
+    display: none;
+}
+.ijo{
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    display: flex;
+    gap: 3;
+}
+.popo{
+    width: 100%;
+    margin-bottom: 30px;
+}
+.gupi img{
+    height:20vh;
+    width: 110%;
+    display: none;
+}
+.gaji img{
+    height: 51vh;
+    display: none;
+}
+.yui, .iouy{
+    width: 100%;
+}
+.iop{
+    height: auto;
+    margin-top: 30px;
+}
+.mjo{
+    width: 30%;
+    margin-bottom: 60px;
+}
+.yut{
+    height: auto;
+}
+
+/* CARD SECTION */
+.mku{
+    flex-direction: column;
+}
+
+.mkj{
+    flex-direction: column;
+    gap: 20px;
+}
+
+.mkl{
+    width: 100%;
+}
+.yup{
+    width: 100%;
+}
+.yub{
+    height: 460vh;
+    width: 100%;
+}
+.klop h3{
+    margin-bottom: 30px;
+    margin-right: 210px;
+}
+.klip{
+    font-size: 30px;
+}
+/* REVIEW */
+.iop{
+    flex-direction: column;
+}
+.kjl{
+  margin-top: 10px;
+}
+.qweer{
+    width: 100%;
+}
+.mkpo{
+    height: 200vh;
+    width: 100%;
+    display: flex;
+    gap: 3%;
+}
+/* NEWS */
+.mkpo{
+    flex-direction: column;
+    
+}
+.mjo{
+    display: none;
+}
+.uiol{
+    width: 100%;
+  
+}
+.jki{
+    height: 160vh;
+    width: 100%;    
+}
+.gtre{
+    
+    font-size: 25px
+}
+/* FOOTER */
+.gtup{
+    flex-direction: column;
+    gap: 20px;
+}
+
+.lkjp, .lkjpk{
+    width: 100%;
+    text-align: center;
+}
+
+.gtupv{
+    gap: 10px;
+}
+.pohgi h3{ 
+    margin-right: 60px;
+   font-size:20px;
+}
+.pohg{
+    margin-bottom: 60px;
+}
+.fog{
+    margin-bottom: 80px;
+}
+.mnb{
+    margin-left: 50px;
+    
+}
+.mnb input{
+    width: 80%;
+}
+.mku{
+    display: none;
+}
+.mnb button{
+    width: 80%;
+}
+/* FIX ICON BAWAH */
+.kjgi:last-child div{
+    margin-left: 0 !important;  
+}
+button, .uyto, .mjo{
+    width: 100%;
+}
+.ugh{
+    gap: 3%;
+}
+.ugh img{
+    width: 8%;
+    height: 3vh;
+}
+.kjgi{
+    margin-bottom: 60px;
+}
+.ugh{
+    height: 8vh;
+    width: 100%;
+}
+/* .ugh{
+    height: 6vh;
+} */
+
+.ghy{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+.ya{
+    width: 40%;
+    display: none;
+}
+.ugh img{
+    display: none;
+}
+.ya img{
+    margin-top: 10px;
+    display: none;
+}
+.kj h1{
+    margin-bottom: 10px;
+}
+}
